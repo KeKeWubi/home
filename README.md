@@ -19,3 +19,4 @@ Windows 上自行核对：
 
 ```powershell
 Get-FileHash 可可B.ttf -Algorithm SHA256
+```
