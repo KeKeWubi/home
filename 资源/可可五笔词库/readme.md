@@ -1,0 +1,5 @@
+可可五笔词库
+本目录不存放词库文件，词库统一维护在 Rime-KeKeWubi/keke_wubi_dict。
+86 版：keke_wubi_86_{system,common,rare}.dict.yaml
+98 版：keke_wubi_98_{system,common,rare}.dict.yaml
+新世纪版：keke_wubi_nc_{system,common,rare}.dict.yaml
